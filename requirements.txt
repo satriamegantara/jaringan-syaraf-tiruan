@@ -1,0 +1,11 @@
+tensorflow>=2.10
+opencv-python
+pandas
+matplotlib
+scikit-learn
+albumentations
+kaggle
+jupyter
+notebook
+tqdm
+pytest
